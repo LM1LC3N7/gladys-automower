@@ -4,7 +4,7 @@
 tondeuses robots Husqvarna Automower® dans Gladys via l'API officielle
 [Automower Connect](https://developer.husqvarnagroup.cloud/apis/automower-connect-api),
 avec une application que vous créez vous-même sur le portail développeur
-Husqvarna. Automower est une marque de Husqvarna AB.
+Husqvarna.
 
 ## Ce que vous obtenez
 
@@ -123,3 +123,5 @@ qu'envoie Husqvarna avec les données sont aussitôt écartées, jamais gardées
 ni affichées. La clé et le secret d'application ne partent
 que chez Husqvarna, et n'apparaissent jamais dans un journal, un statut ou
 une scène.
+
+Automower et son logo sont des marques de Husqvarna AB (publ). Cette intégration est non officielle, sans lien avec Husqvarna AB (publ) ni approuvée par Husqvarna AB (publ).

@@ -87,6 +87,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.husqvarna.com/uk/terms-of-use/ gives no right to use HUSQVARNA trademarks, trade names or logos; no logo, trademark notice kept
 - **SDK `^0.16.0`** (2026-11-04, migration wave 7): it adds the ai, tts and
   music types; no effect here (no device carries `poll_frequency`, so Gladys
   never polls them). Every feature already had a numeric `min` and `max`;

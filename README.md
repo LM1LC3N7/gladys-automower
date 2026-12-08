@@ -57,4 +57,6 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 
 ## License
 
-Apache-2.0. Automower is a trademark of Husqvarna AB.
+Apache-2.0.
+
+Automower and its logo are trademarks of Husqvarna AB (publ). This integration is unofficial and is not affiliated with, endorsed or sponsored by Husqvarna AB (publ).

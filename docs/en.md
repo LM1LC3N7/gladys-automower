@@ -4,7 +4,6 @@
 Automower® robotic mowers into Gladys through the official
 [Automower Connect API](https://developer.husqvarnagroup.cloud/apis/automower-connect-api),
 with an application you create yourself on the Husqvarna Developer Portal.
-Automower is a trademark of Husqvarna AB.
 
 ## What you get
 
@@ -113,3 +112,5 @@ typical week uses about 2 % of the allowance.
 The integration uses the state of your mowers only: the GPS positions
 Husqvarna sends along are dropped at once, never stored nor shown. The application key and secret go to Husqvarna
 only, and never appear in a log, a status or a scene.
+
+Automower and its logo are trademarks of Husqvarna AB (publ). This integration is unofficial and is not affiliated with, endorsed or sponsored by Husqvarna AB (publ).
